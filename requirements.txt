@@ -1,0 +1,74 @@
+# Core LLM + LangChain
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+langsmith
+
+# OpenAI
+openai
+tiktoken
+
+# Environment Variables
+python-dotenv
+
+# Web Scraping / Tools
+beautifulsoup4
+lxml
+requests
+httpx
+tabulate
+tavily-python
+
+# Async Support
+aiohttp
+asyncio
+
+# Agent + Runnable + LCEL Support
+pydantic
+typing-extensions
+
+# Search / Research Utilities
+duckduckgo-search
+wikipedia
+arxiv
+
+# Vector Store / Embeddings (Optional but useful)
+faiss-cpu
+chromadb
+
+# Data Handling
+pandas
+numpy
+
+# Logging / Debugging
+rich
+loguru
+
+# API / Backend (Optional)
+fastapi
+uvicorn
+
+# Frontend / UI (Optional if using Streamlit)
+streamlit
+
+# Parsing / Extraction
+pypdf
+unstructured
+
+# Retry / Robustness
+tenacity
+
+# Token Counting / Monitoring
+tokenizers
+
+# Testing
+pytest
+
+# Jupyter (Optional)
+notebook
+ipykernel
+
+# streamlit
+streamlit
